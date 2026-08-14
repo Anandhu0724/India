@@ -1,0 +1,4 @@
+.vscode/
+*.log
+embed_frame.js
+update_clipping.js
